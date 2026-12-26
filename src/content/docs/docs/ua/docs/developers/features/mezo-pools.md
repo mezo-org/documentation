@@ -117,11 +117,10 @@ CL-позиції можна стейкати в gauges, щоб отримува
 
 | Назва | Адреса |
 |------|---------|
-| VeBTC | `0x7D807e9CE1ef73048FEe9A4214e75e894ea25914` |
-| VeBTCVoter | `0x3A4a6919F70e5b0aA32401747C471eCfe2322C1b` |
-| VeBTCRewardsDistributor | `0x535E01F948458E0b64F9dB2A01Da6F32E240140f` |
-| VeBTCEpochGovernor | `0x1494102fa1b240c3844f02e0810002125fb5F054` |
-| ChainFeeSplitter | `0xcb79aE130b0777993263D0cdb7890e6D9baBE117` |
+| VeBTC | `0x3D4b1b884A7a1E59fE8589a3296EC8f8cBB6f279` |
+| PoolsVoter | `0x48233cCC97B87Ba93bCA212cbEe48e3210211f03` |
+| VeBTCRewardsDistributor | `0xb58477e074265BdC7F7ca6100eD0f7De264F74A2` |
+| ChainFeeSplitter | `0x0268ABa7FaB1ceC04ce557313C94D5832B407AA3` |
 
 ### Testnet — контракти базових пулів
 
@@ -149,8 +148,7 @@ CL-позиції можна стейкати в gauges, щоб отримува
 
 | Назва | Адреса |
 |------|---------|
-| VeBTC | `0xB63fcCd03521Cf21907627bd7fA465C129479231` |
-| VeBTCVoter | `0x72F8dd7F44fFa19E45955aa20A5486E8EB255738` |
-| VeBTCRewardsDistributor | `0x10B0E7b3411F4A38ca2F6BB697aA28D607924729` |
-| VeBTCEpochGovernor | `0x12fda93041aD8aB6d133aE4d038b5159033d937a` |
-| ChainFeeSplitter | `0x63aD4D014246eaD52408dF3BC8F046107cbf6065` |
+| VeBTC | `0x38E35d92E6Bfc6787272A62345856B13eA12130a` |
+| PoolsVoter | `0x263F1Fd5fB7F866881e1B6cD7d5d6c40Fd985F0D` |
+| VeBTCRewardsDistributor | `0x9050218f89F0b5b17df4a30Ba4Fc97C72E307442` |
+| ChainFeeSplitter | `0x814b08D5293689F5F57f8B31E40A7903C0A4E191` |
